@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVA Script Events</title>
+   
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>MY PORTFOLIO</h1>
+  
+     <header class="main-header">
+        <div class="header-content">
+            <h1 class="site-title">My Portfolio</h1>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#me" data-section="me">My Self</a></li>
+                    <li><a href="#qualifications" data-section="qualifications">Qualifications And Experience</a></li>
+                    <li><a href="#college" data-section="college">Colleges / Universities</a></li>
+                    <li><a href="#hobbies" data-section="hobbies">Hobbies</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main-content">
+        <section id="home" class="hero-section section active">
+            <div class="hero-content">
+                <h2 class="hero-title">Welcome to My Portfolio</h2>
+                <p class="hero-subtitle">Explore my work and get to know me better</p>
+                <div class="search-container">
+                    <input type="text" id="my-achievements" placeholder="Search achievements" class="search-input">
+                    <button id="search-btn" class="search-button">Search</button>
+                    <button id="clear-search" class="clear-button" style="display: none;">Clear</button>
+                </div>
+            </div>
+        </section>
+ <section id="filters" class="filter-section">
+         
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Qualifications</button>
+                <button class="filter-btn" data-category="school">School</button>
+                <button class="filter-btn" data-category="college">College</button>
+                <button class="filter-btn" data-category="undergraduate">Undergraduate</button>
+                <button class="filter-btn" data-category="postgraduate">Postgraduate</button>
+                <button class="filter-btn" data-category="projects">Projects</button>
+            </div>
+        </section>
+
+            <div class="qualifications-container">
+                <!-- Qualification cards will be dynamically inserted here -->
+        </section>
+ <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; My Portfolio. All Information Is CorrectTo The Best Of My Knowledge.</p>
+            <div class="footer-links">
+                <a href="#queries">All Queries Are Welcome</a>
+                <a href="#contact">Please Contact Me For 
+                    Further Information</a>
+            </div>
+        </div>
+    </footer>
